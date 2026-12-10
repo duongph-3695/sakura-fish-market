@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto), "Noto Sans JP", system-ui, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #1e293b;
+  font-family: var(--font-sans);
+}
