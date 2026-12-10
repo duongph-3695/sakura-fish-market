@@ -5,6 +5,8 @@ Prototype chạy thật cho đề **Product A — Chợ thủy sản Vịnh Saku
 | | |
 |---|---|
 | **URL demo (Vercel)** | https://sakura-fish-market.vercel.app |
+| **Repo** | https://github.com/duongph-3695/sakura-fish-market (public; push lên `main` → Vercel tự deploy) |
+| **Quick Report AI** | [docs/quick-report-ai.md](docs/quick-report-ai.md) |
 | **Supabase project** | https://supabase.com/dashboard/project/nktbvrdtxcitophtzinp (`sakura-fish-market`, Tokyo) |
 | **Danh sách màn hình bản chốt + phần mock** | [docs/screen-list.md](docs/screen-list.md) |
 
