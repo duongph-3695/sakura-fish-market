@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>SK_SERI_ENTRY wireframe</title>
+<link rel="stylesheet" href="../../../_common/wireframe-kit.css"></head>
+<body data-nav="せり結果入力">
+<main id="page">
+  <div data-id="A-1"><div class="scr">SCR-311 ／ SK_SERI_ENTRY</div><h1>せり結果入力</h1></div>
+  <p class="sub" data-id="A-2">せりの最終結果のみを入力します。手やり・符丁は人が読み取り、システムは記録だけ行います（OCR・AI 読み取りなし）。</p>
+  <div class="legend">赤い番号 = 画面仕様書 4.1 の項目ID</div>
+  <div class="card">
+    <div class="grid g3">
+      <div><div class="lbl req">ロット</div><div class="in sel val" data-id="B-1">L20261210-002　マアジ（上）</div></div>
+      <div><div class="lbl">残数量</div><div class="in val" data-id="B-2" style="background:#f2f2f2">240.0 kg</div></div>
+      <div><div class="lbl req">確認者（せり人）</div><div class="in val" data-id="B-3">佐藤</div></div>
+    </div>
+    <div class="lbl">落札者（複数可）</div>
+    <table data-id="C-1"><tr><th style="width:40%">買受人（仲卸・売買参加者のみ）</th><th>数量 (kg)</th><th>単価</th><th class="r">金額</th><th></th></tr>
+      <tr><td><div class="in sel val" data-id="C-2">N01 丸八水産（仲卸）</div></td><td><div class="in val" data-id="C-3">150</div></td><td><div class="in val" data-id="C-4">640</div></td><td class="r" data-id="C-5">¥96,000</td><td><span class="btn sm" data-id="C-6">✕</span></td></tr>
+      <tr><td><div class="in sel val">T02 割烹 しおさい（売買参加者）</div></td><td><div class="in val">120</div></td><td><div class="in val">650</div></td><td class="r">¥78,000</td><td><span class="btn sm">✕</span></td></tr>
+    </table>
+    <div class="row"><span class="btn sm" data-id="C-7">＋ 落札者を追加</span><span class="grow"></span>
+      <span data-id="C-8">合計 <b class="err">270.0 kg（残数量を超えています）</b>　¥174,000</span></div>
+    <div class="row"><span class="btn pri dis" data-id="D-1">せり結果を確定</span>
+      <span class="msg err" data-id="D-3">2 行目：T02 は参加上限（¥500,000/日）を超えます。いずれの取引も作成されていません。</span></div>
+    <div class="info" data-id="D-2">落札者ごとに 1 件の取引（種別：せり）が作成されます。いずれか 1 件でも資格・残数量の検査に失敗すると全件が取り消されます（トランザクション）。</div>
+  </div>
+</main>
+<script src="../../../_common/wireframe-kit.js"></script>
+</body></html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>SK_INCENTIVE wireframe</title>
+<link rel="stylesheet" href="../../../_common/wireframe-kit.css"></head>
+<body data-nav="完納奨励金" data-user="照合 部長 ／ 照合">
+<main id="page">
+  <div data-id="A-1"><div class="scr">SCR-701 / SCR-702 / SCR-703 ／ SK_INCENTIVE</div><h1>完納奨励金</h1></div>
+  <p class="sub" data-id="A-2">期限内に入金された金額 × 料率 × 110/100 を円未満切り捨て。猶予期間なし、期限超過分は 0（BR-INC-01）。</p>
+  <div class="legend">赤い番号 = 画面仕様書 4.1 の項目ID</div>
+  <div class="card"><div class="row">
+    <div><div class="lbl req">対象期間</div><div class="in sel val" data-id="A-3" style="width:160px">2026-10</div></div>
+    <div class="grow" data-id="A-4"><div class="lbl">適用料率版</div>v2（0.350%、2026-04-01〜、下限 ¥0）</div>
+    <div data-id="A-6"><div class="lbl">状態</div><span class="badge ok">計算済（12/10 09:12）</span></div>
+    <span class="btn pri" data-id="A-5">再計算</span></div></div>
+  <div class="grid g11">
+    <div class="card"><h2>入金状況（SCR-701）</h2>
+      <table data-id="B-1"><tr><th>参加者</th><th class="r">請求額</th><th>期限</th><th>入金日</th><th>判定</th></tr>
+        <tr><td>N01 丸八水産</td><td class="r">¥4,820,000</td><td>11/10</td><td>11/08</td><td><span class="badge ok">期限内</span></td></tr>
+        <tr><td>N03 魚吉</td><td class="r">¥2,960,000</td><td>11/10</td><td>11/11</td><td><span class="badge err">期限超過</span></td></tr>
+        <tr><td>T02 割烹 しおさい</td><td class="r">¥180,000</td><td>11/10</td><td>11/09</td><td><span class="badge ok">期限内</span></td></tr>
+        <tr><td>N06 大漁屋</td><td class="r">¥1,200,000</td><td>11/10</td><td>—</td><td><span class="badge">未入金</span></td></tr></table>
+      <div class="overlay-note" data-id="B-2">入金データの取込（会計連携 CSV）はモック：シードデータで代替。</div></div>
+    <div class="card"><h2>計算結果（SCR-703）</h2>
+      <table data-id="C-1"><tr><th>参加者</th><th>区分</th><th class="r">対象額（期限内）</th><th class="r">対象外</th><th class="r">料率</th><th class="r">奨励金</th></tr>
+        <tr><td>N01</td><td>仲卸</td><td class="r">¥4,820,000</td><td class="r">¥0</td><td class="r">0.350%</td><td class="r"><b>¥18,557</b></td></tr>
+        <tr><td>N03</td><td>仲卸</td><td class="r">¥0</td><td class="r">¥2,960,000</td><td class="r">0.350%</td><td class="r">¥0</td></tr>
+        <tr><td>T02</td><td>売買参加者</td><td class="r">¥180,000</td><td class="r">¥0</td><td class="r">0.350%</td><td class="r">¥0 <span class="overlay-note">下限未満</span></td></tr>
+        <tr><td>N06</td><td>仲卸</td><td class="r">¥0</td><td class="r">¥1,200,000</td><td class="r">0.350%</td><td class="r">¥0</td></tr>
+        <tr data-id="C-2"><th colspan="2">合計</th><th class="r">¥5,000,000</th><th class="r">¥4,160,000</th><th></th><th class="r">¥18,557</th></tr></table>
+      <div class="overlay-note" data-id="C-3">（未計算の期間：「この期間はまだ計算されていません。「計算実行」を押してください。」）</div>
+      <span class="btn sm" data-id="C-4" style="align-self:flex-start">CSV出力</span></div>
+  </div>
+</main>
+<script src="../../../_common/wireframe-kit.js"></script>
+</body></html>

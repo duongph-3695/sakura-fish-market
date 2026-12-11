@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>SK_DAILY_CLOSING wireframe</title>
+<link rel="stylesheet" href="../../../_common/wireframe-kit.css"></head>
+<body data-nav="日次照合・業務日ロック" data-user="照合 部長 ／ 照合">
+<main id="page">
+  <div class="row"><div data-id="A-1" class="grow"><div class="scr">SCR-601 / SCR-602 ／ SK_DAILY_CLOSING</div><h1>日次照合・業務日ロック</h1></div>
+    <div class="in sel val" data-id="A-2" style="width:180px">2026-12-10</div><span class="badge ok" data-id="A-3">オープン</span></div>
+  <div class="legend">赤い番号 = 画面仕様書 4.1 の項目ID。右下はロック解除モーダル E</div>
+  <div class="card"><h2>日次照合表</h2>
+    <div class="grid g4">
+      <div class="stat" data-id="B-1"><div class="lbl">確定取引 件数（取消除く）</div><div class="v">12 件</div><div class="overlay-note">取消 0</div></div>
+      <div class="stat" data-id="B-2"><div class="lbl">相対取引 金額</div><div class="v">¥650,980</div></div>
+      <div class="stat" data-id="B-3"><div class="lbl">せり 金額</div><div class="v">¥153,480</div></div>
+      <div class="stat" data-id="B-4"><div class="lbl">取引数量</div><div class="v">714.0 kg</div></div>
+      <div class="stat" data-id="B-5"><div class="lbl">引渡し済（不足確定を含む）</div><div class="v">402.0 kg</div></div>
+      <div class="stat" data-id="B-6"><div class="lbl">未引渡し数量</div><div class="v warn">312.0 kg</div><div class="overlay-note">翌業務日に未完了として繰越</div></div>
+      <div class="stat" data-id="B-7"><div class="lbl">引渡し例外（不足・返品）</div><div class="v">1 件</div></div>
+      <div class="stat" data-id="B-8"><div class="lbl">本日計上の反対/差分</div><div class="v">−¥5,000</div></div>
+    </div>
+    <table data-id="B-9"><tr><th>区分</th><th>元取引</th><th>元業務日</th><th class="r">数量</th><th class="r">金額</th></tr>
+      <tr><td>反対</td><td>A20261208-001</td><td>2026-12-08</td><td class="r">−60.0</td><td class="r">−¥66,600</td></tr>
+      <tr><td>差分</td><td>A20261208-001</td><td>2026-12-08</td><td class="r">55.0</td><td class="r">¥61,600</td></tr></table>
+    <div class="stat" data-id="B-10"><span class="err">承認待ちの訂正申請：1 件</span>　<span class="link">訂正申請へ</span></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h2>ロック</h2>
+      <div class="row"><span class="btn pri dis" data-id="C-1">業務日をロック</span><span class="btn dis" data-id="C-3">会計データ再出力</span></div>
+      <div class="err" data-id="C-2">承認待ちの訂正申請があるためロックできません → 訂正申請へ</div>
+      <h2>業務日カレンダー（直近）</h2>
+      <table data-id="D-1"><tr><th>業務日</th><th>状態</th><th>ロック</th><th></th></tr>
+        <tr><td>2026-12-10</td><td><span class="badge ok">オープン</span></td><td>—</td><td></td></tr>
+        <tr><td>2026-12-09</td><td><span class="badge">ロック済</span></td><td>照合 部長 12/09 10:31</td><td><span class="btn sm" data-id="D-2">解除</span></td></tr>
+        <tr><td>2026-12-08</td><td><span class="badge">ロック済</span></td><td>照合 部長 12/08 10:12</td><td><span class="btn sm">解除</span></td></tr></table></div>
+    <div class="modal"><b>ロック解除（2026-12-09）</b>
+      <div class="info" data-id="E-1">ロック解除は例外操作です。理由は監査ログに記録されます。</div>
+      <div class="lbl req">解除理由</div><div class="in ta" data-id="E-2">例：会計出力の再作成のため</div>
+      <div class="row end"><span class="btn" data-id="E-4">閉じる</span><span class="btn pri" data-id="E-3">解除する</span></div></div>
+  </div>
+</main>
+<script src="../../../_common/wireframe-kit.js"></script>
+</body></html>

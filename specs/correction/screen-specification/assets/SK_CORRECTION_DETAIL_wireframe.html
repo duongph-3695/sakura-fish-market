@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>SK_CORRECTION_DETAIL wireframe</title>
+<link rel="stylesheet" href="../../../_common/wireframe-kit.css"></head>
+<body data-nav="訂正申請" data-user="照合 部長 ／ 照合">
+<main id="page">
+  <div class="row"><div data-id="A-1" class="grow"><div class="scr">SCR-403 ／ SK_CORRECTION_DETAIL</div><h1>訂正申請 詳細・承認　<span class="badge warn" data-id="A-2">承認待ち</span></h1></div>
+    <span class="btn sm" data-id="A-3">← 一覧へ</span></div>
+  <div class="legend">赤い番号 = 画面仕様書 4.1 の項目ID。右下は取引詳細（SCR-303）から開くモーダル M（SCR-401）</div>
+  <div class="grid g2">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card"><h2>訂正内容（前 → 後）</h2>
+        <table data-id="B-1"><tr><th></th><th class="r">数量</th><th class="r">単価</th><th class="r">金額</th></tr>
+          <tr><td>訂正前</td><td class="r">60.0 kg</td><td class="r">¥1,110</td><td class="r">¥66,600</td></tr>
+          <tr><td>訂正後</td><td class="r">55.0 kg</td><td class="r">¥1,120</td><td class="r">¥61,600</td></tr>
+          <tr><td>差額</td><td class="r err">−5.0 kg</td><td class="r">+¥10</td><td class="r err">−¥5,000</td></tr></table>
+        <dl class="kv">
+          <dt>取引</dt><dd data-id="B-2" class="link">A20261208-001</dd>
+          <dt>業務日</dt><dd data-id="B-3">2026-12-08 <span class="badge">ロック済</span></dd>
+          <dt>買受人 / 理由</dt><dd data-id="B-4">N01 丸八水産 ／ 計量やり直し（取引 花子・12/10 05:02）</dd>
+          <dt>判定者</dt><dd data-id="B-5" class="overlay-note">（判定後に表示）</dd>
+        </dl></div>
+      <div class="card"><h2>承認時の処理</h2>
+        <div class="info" data-id="C-1">業務日はロック済み → 元取引は変更せず、本日の業務日（2026-12-10）に反対仕訳・差分を計上します。</div>
+        <table data-id="C-2"><tr><th>区分</th><th class="r">数量</th><th class="r">金額</th><th>計上業務日</th></tr>
+          <tr><td>反対（reverse）</td><td class="r">−60.0</td><td class="r">−¥66,600</td><td>2026-12-10</td></tr>
+          <tr><td>差分（delta）</td><td class="r">55.0</td><td class="r">¥61,600</td><td>2026-12-10</td></tr></table></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card"><h2>判定</h2>
+        <div class="lbl">コメント（却下時は必須）</div><div class="in ta" data-id="D-1">計量票を確認済み</div>
+        <div class="row"><span class="btn pri" data-id="D-2">承認</span><span class="btn" data-id="D-3">却下</span></div>
+        <div class="overlay-note err" data-id="D-4">※ 申請者本人は承認できません（別の照合担当でログインしてください）</div>
+        <div class="overlay-note" data-id="D-5">承認は照合（SETTLEMENT）ロールが行います。</div></div>
+      <div class="modal"><b>訂正申請（SCR-401）— 取引詳細から開くモーダル</b>
+        <div class="info" data-id="M-1">現在：60.0 kg × ¥1,110 = ¥66,600</div>
+        <div class="grid g11"><div><div class="lbl req">訂正後 数量</div><div class="in val" data-id="M-2">55.0</div></div>
+          <div><div class="lbl req">訂正後 単価</div><div class="in val" data-id="M-3">1,120</div></div></div>
+        <div data-id="M-4">訂正後 ¥61,600（差額 <span class="err">−¥5,000</span>）</div>
+        <div class="lbl req">訂正理由</div><div class="in ta val" data-id="M-5">計量やり直し</div>
+        <div class="row end"><span class="btn" data-id="M-7">閉じる</span><span class="btn pri" data-id="M-6">申請する</span></div></div>
+    </div>
+  </div>
+</main>
+<script src="../../../_common/wireframe-kit.js"></script>
+</body></html>

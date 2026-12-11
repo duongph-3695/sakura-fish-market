@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>SK_PARTICIPANT_DETAIL wireframe</title>
+<link rel="stylesheet" href="../../../_common/wireframe-kit.css"></head>
+<body data-nav="参加者管理" data-user="照合 部長 ／ 照合">
+<main id="page">
+  <div class="row"><div data-id="A-1" class="grow"><div class="scr">SCR-102 / SCR-103 ／ SK_PARTICIPANT_DETAIL</div><h1>N05 海幸　<span class="badge" data-id="A-2">仲卸</span></h1></div>
+    <span class="btn sm" data-id="A-3">← 一覧へ</span><span class="btn" data-id="A-4">資格状態の変更</span></div>
+  <div class="legend">赤い番号 = 画面仕様書 4.1 の項目ID。右は資格状態変更モーダル E（SCR-103）</div>
+  <div class="grid g2">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="card"><h2>基本情報・参加根拠</h2>
+        <dl class="kv">
+          <dt>状態</dt><dd data-id="B-1"><span class="badge err">失効</span></dd>
+          <dt>区分</dt><dd data-id="B-2">仲卸</dd>
+          <dt>参加根拠</dt><dd data-id="B-3"><b>許可</b>　許-1025</dd>
+          <dt>有効期間</dt><dd data-id="B-4">2021-12-01 〜 <span class="err">2026-11-30</span></dd>
+          <dt>参加上限/日</dt><dd data-id="B-5">-（売買参加者のみ）</dd>
+          <dt>停止・取消</dt><dd data-id="B-6">許可の停止は条件付き（業務規程による）</dd>
+          <dt>電話 / 備考</dt><dd data-id="B-7">0465-22-1025 ／ 許可期限切れ</dd>
+        </dl></div>
+      <div class="card"><h2>資格状態の履歴</h2>
+        <table data-id="C-1"><tr><th>日時</th><th>変更</th><th>理由</th><th>担当</th></tr>
+          <tr><td>12/01 02:00</td><td>有効 → 失効</td><td>許可期限 2026-11-30 到来（自動失効）</td><td>システム</td></tr></table></div>
+      <div class="card"><h2>最近の買受取引</h2>
+        <table data-id="D-1"><tr><th>取引番号</th><th>業務日</th><th>種別</th><th class="r">金額</th><th>状態</th></tr>
+          <tr><td colspan="5" class="overlay-note">データがありません</td></tr></table></div>
+    </div>
+    <div class="modal" style="align-self:start"><b>資格状態の変更（SCR-103）</b>
+      <div data-id="E-1">現在の状態：<span class="badge err">失効</span></div>
+      <div class="lbl req">新しい状態</div><div class="in sel val" data-id="E-2">再審査中</div>
+      <div class="overlay-note">選択肢：一時停止 / 再審査中（失効 → 有効 は不可：再審査を経由）</div>
+      <div class="lbl req">理由</div><div class="in ta" data-id="E-3">例：許可更新申請を受理、再審査開始</div>
+      <div class="info" data-id="E-4">変更は直ちに取引確定の判定に反映されます。</div>
+      <div class="row end"><span class="btn" data-id="E-6">閉じる</span><span class="btn pri" data-id="E-5">変更する</span></div></div>
+  </div>
+</main>
+<script src="../../../_common/wireframe-kit.js"></script>
+</body></html>
